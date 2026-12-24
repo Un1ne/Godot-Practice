@@ -1,0 +1,9 @@
+.godot/
+*.translation
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+.env
+export_credentials.cfg
