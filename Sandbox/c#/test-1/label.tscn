@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b2c8ygudlvmin"]
+
+[ext_resource type="Texture2D" uid="uid://0ii0g4nqe5qr" path="res://icon.svg" id="1_06tve"]
+[ext_resource type="Script" uid="uid://bftebbac02s5d" path="res://GodotSprite2D.cs" id="2_i3osk"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1247257480]
+position = Vector2(833, 282)
+texture = ExtResource("1_06tve")
+script = ExtResource("2_i3osk")
